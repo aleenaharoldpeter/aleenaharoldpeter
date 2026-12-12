@@ -21,7 +21,7 @@
 ## 🔎 TL;DR (for recruiters & maintainers)
 
 - 🎖 **CrowdStrike NextGen Scholar**
-- 📝 **Published Researcher at CIE 53** (1 First-Author Paper [#139], 1 Co-Author Paper [#196])
+- 📝 **Published Researcher at CIE 53** (1 First-Author Paper [#139], 1 Co-Author Paper [#196]), **ICSEM VTU 2026**(1 Co-Author and Lead Researcher [#189])
 - 🌍 **ex - #semanticClimate Intern**
 - 🎓 **Stanford Code in Place Section Leader (Volunteer)**
 - 🛠 **Open Source Maintainer & Contributor** (GSSoC, SWOC, OSCI, ECWoC, Hacktoberfest)
