@@ -43,7 +43,11 @@
 - 🎖 **CrowdStrike NextGen Scholar** — Awarded prestigious global tech scholarship recognition.
 - 📝 **CIE 53 Published Researcher** — Authored two accepted peer-reviewed papers at the 53rd International Conference on Computers & Industrial Engineering:
   - **First Author & Presenter (Paper #139)**: Led research design, execution, and conference presentation.
-  - **Co-Author (Paper #196)**: Collaborated with lead author Madhusmita Das on research in the Robust Optimization track. 
+  - **Co-Author (Paper #196)**: Collaborated with lead author Madhusmita Das on research in the Robust Optimization track.
+- 📝 **ICSEM 2026 Accepted Researcher & Research Lead (Paper #189)** — Co-Author and Lead Researcher of *“Software Dependency Risks: An Integrative Literature Review”*, accepted at the International Conference on Sustainable Engineering & Management (ICSEM-2026), organized by Visvesvaraya Technological University (VTU), Mysuru.
+  - **Research Leadership:** Led the research project, conceptualization, literature investigation, and manuscript development.
+  - **Mentorship & Collaboration:** Guided and supported the first three authors throughout the research and paper-writing process.
+  - **Research Contribution:** Developed an integrative synthesis of 20 studies examining security, maintenance, structural, quality, ecosystem, and compliance risks in software dependencies.
 - 🌍 **#semanticClimate Intern**
 - 🎓 **Stanford Code in Place Section Leader (Volunteer)**
 - 🏆 **Top 2.6% Contributor — GSSoC 2025** 
