@@ -508,7 +508,7 @@ Repository workflow improvements
 
 🎓 **B.E. — Information Science & Engineering**  
 Gopalan College of Engineering and Management  
-**CGPA:** 9.32 / 10 (as of sixth semester)
+**CGPA:** 9.33 / 10 (as of sixth semester)
 
 ---
 
